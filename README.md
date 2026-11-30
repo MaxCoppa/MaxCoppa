@@ -21,6 +21,13 @@ I am seeking research-oriented opportunities in **ML/AI, quantitative modeling, 
 - **CAUSALITY**  
   Exploring the fascinating realm of causality as a research intern at Capital Fund Management (CFM).
 
+- **Prediction Market Arbitrage**  
+  Exploring cross-market arbitrage opportunities, market microstructure, and quantitative trading strategies in prediction markets.
+
+- **Generalist Gaming Agent**  
+  Developing reinforcement learning agents capable of playing and generalizing across multiple games.  
+  [Competition](https://www.kaggle.com/competitions/generalist-gaming-agent)
+
 ---
 
 ## Featured Projects  

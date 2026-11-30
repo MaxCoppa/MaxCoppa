@@ -29,7 +29,7 @@ A selection of some projects.
 
 - **Low-Rank Optimal Transport in OTT-JAX**  
   Contributing to the open-source OTT-JAX toolbox by implementing a low-rank optimal transport solver based on factor relaxation and flexible latent couplings. Developed modular components for Sinkhorn projections, factor updates, latent coupling optimization, and visualization; validated the method on synthetic transport experiments. Supervised by Prof. Marco Cuturi (ENSAE Paris, Apple). \
-  [Project](https://github.com/MaxCoppa/Low-Rank-Optimal-Transport-with-FRLC-in-OTT-JAX)
+  [Project](https://github.com/MaxCoppa/Optimal-Transport-Tuto)
 
 - **QRT Asset Allocation Data Challenge**  
   Forecasted daily return signs across 65 asset allocations under low signal-to-noise conditions. Designed leakage-free validation and residual modeling strategies combining market-level and allocation-specific signals.  

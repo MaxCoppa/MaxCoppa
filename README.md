@@ -42,7 +42,7 @@ A selection of some projects.
   Forecasted daily return signs across 65 asset allocations under low signal-to-noise conditions. Designed leakage-free validation and residual modeling strategies combining market-level and allocation-specific signals.  
   [Project](https://github.com/MaxCoppa/qrt-asset-allocation-performance-forecasting)
 
-- **QRT ENS Data Challenge 2026 — Temporal Leakage Investigation**  
+- **QRT ENS Data Challenge 2026**
   Investigated temporal leakage in anonymized financial time series through cross-sectional matching, temporal reconstruction, and controlled validation experiments. Ranked 30th out of 2,078 participants (top 1.5%).  
   [Project](https://github.com/MaxCoppa/qrt-asset-allocation-performance-forecasting-2026-leakage)
 

@@ -38,9 +38,13 @@ A selection of some projects.
   Contributing to the open-source OTT-JAX toolbox by implementing a low-rank optimal transport solver based on factor relaxation and flexible latent couplings. Developed modular components for Sinkhorn projections, factor updates, latent coupling optimization, and visualization; validated the method on synthetic transport experiments. Supervised by Prof. Marco Cuturi (ENSAE Paris, Apple). \
   [Project](https://github.com/MaxCoppa/Optimal-Transport-Tuto)
 
-- **QRT Asset Allocation Data Challenge**  
+- **QRT Asset Allocation Data Challenge 2025**  
   Forecasted daily return signs across 65 asset allocations under low signal-to-noise conditions. Designed leakage-free validation and residual modeling strategies combining market-level and allocation-specific signals.  
   [Project](https://github.com/MaxCoppa/qrt-asset-allocation-performance-forecasting)
+
+- **QRT ENS Data Challenge 2026 — Temporal Leakage Investigation**  
+  Investigated temporal leakage in anonymized financial time series through cross-sectional matching, temporal reconstruction, and controlled validation experiments. Ranked 30th out of 2,078 participants (top 1.5%).  
+  [Project](https://github.com/MaxCoppa/qrt-asset-allocation-performance-forecasting-2026-leakage)
 
 - **Molecular Graph Captioning**  
   Developed a graph-to-text framework generating human-readable molecular captions from graph representations. Combined graph neural networks, pretrained language models, contrastive learning, and retrieval-based methods as part of the ALTEGRAD course within the MVA / M2DS program.  
